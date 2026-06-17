@@ -1,0 +1,6 @@
+@FlowPulse.API_HostAddress = http://localhost:5097
+
+GET {{FlowPulse.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

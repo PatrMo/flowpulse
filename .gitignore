@@ -1,0 +1,34 @@
+## .NET
+*.user
+*.suo
+.vs/
+bin/
+obj/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+**/Properties/launchSettings.json
+
+## Logs
+logs/
+*.log
+
+## DB
+*.db
+*.db-shm
+*.db-wal
+
+## Docker
+.dockerignore
+
+## Secrets
+appsettings.Development.json
+appsettings.Local.json
+*.pfx
+*.p12
+
+## OS
+.DS_Store
+Thumbs.db
